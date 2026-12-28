@@ -41,7 +41,7 @@ I bring together analytical thinking, technical communication, and an interdisci
 
 ## TECHNOLOGIES & TOOLS
 
-**Programming Languages:** C, Python, R, JavaScript
+**Programming Languages:** C, Python, JavaScript
 
 **Web Technologies:** HTML, CSS
 
