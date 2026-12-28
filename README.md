@@ -1,81 +1,105 @@
-# Hi, I'm Camila Evangelista 👋
+# Camila Evangelista
 
-### Technology | AI Training & Evaluation | Software Development
+**Information Systems | Artificial Intelligence | Software Development**
 
-I'm a multidisciplinary professional currently pursuing a **B.Sc. in Information Systems at the Federal University of Pará (UFPA), Brazil**.
+Multidisciplinary professional currently pursuing a B.Sc. in Information Systems at the Federal University of Pará (UFPA), Brazil.
 
-My background combines technology, academic research, data analysis, technical writing, and digital communication. I'm particularly interested in Artificial Intelligence, LLM evaluation, software development, and data-driven solutions.
+My background combines technology, academic research, data analysis, technical writing, and digital communication. My professional interests include Artificial Intelligence, LLM evaluation, software development, and data-driven solutions.
 
-I enjoy working at the intersection of technology, language, and analytical thinking — turning complex information into clear, structured, and useful outcomes.
+I bring together analytical thinking, technical communication, and an interdisciplinary academic background to approach complex problems and develop structured solutions.
 
 ---
 
-## 🔍 Areas of Interest
+## AREAS OF INTEREST
 
-- Artificial Intelligence and LLM Evaluation
-- AI Training and Content Quality Assessment
-- Software Development and Engineering
-- Data Analysis and Data Science
-- Algorithms and Data Structures
-- Requirements Engineering
-- Technical Writing and Documentation
+| Artificial Intelligence | Software Development |
+|---|---|
+| LLM Evaluation | C Programming |
+| AI Training | Python |
+| Content Quality Assessment | Software Engineering |
 
-## 🛠️ Technologies & Tools
+| Data & Research | Technical Communication |
+|---|---|
+| Data Analysis | Technical Writing |
+| Academic Research | Requirements Engineering |
+| Data Science | Documentation |
 
-**Programming and Data**
-- C
-- Python
-- R
-- JavaScript
-- HTML & CSS
-- Jupyter Notebook
+---
 
-**Development Tools**
-- Git & GitHub
-- Make
+## TECHNOLOGIES & TOOLS
 
-**Professional Skills**
-- Content evaluation and quality review
-- Technical writing and documentation
-- Requirements analysis and user stories
-- Research and analytical thinking
-- Brazilian Portuguese language evaluation
+**Programming:** C, Python, R, JavaScript
 
-## 🚀 Featured Project
+**Web:** HTML, CSS
+
+**Data & Analysis:** Jupyter Notebook, Data Analysis
+
+**Development Tools:** Git, GitHub, Make
+
+---
+
+## SELECTED PROJECT
 
 ### [ConectaTCC](https://github.com/camilaeva/ConectaTCC)
 
-An academic software project developed in C as part of the Data Structures II course at UFPA.
+Academic software project developed in C as part of the Data Structures II course at UFPA.
 
 The system recommends potential undergraduate thesis (TCC) advisors by comparing students' academic interests with professors' research areas.
 
-**Concepts and techniques:**
+**Technical concepts:**
 - Hash tables
 - Linked lists
 - Data organization and retrieval
 - Recommendation logic
 - Modular programming in C
 
-## 🎓 Education
+---
 
-- **B.Sc. in Information Systems** — Federal University of Pará (UFPA) | In progress
-- **M.Sc. in Geology and Geochemistry** — UFPA
-- **B.Sc. in Oceanography** — UFPA
+## PROFESSIONAL BACKGROUND
 
-My interdisciplinary academic background contributes to my analytical perspective, research skills, and ability to approach complex problems from different angles.
+**AI Training & Content Evaluation**
 
-## 📚 Currently Developing
+Interest in AI training projects involving language quality, response evaluation, factual consistency, and improvement of LLM outputs in Brazilian Portuguese.
 
-- Software development and programming in C
-- Data structures and algorithms
-- Artificial Intelligence and LLM evaluation
-- Data analysis and computational problem-solving
+**Technical Writing & Requirements Analysis**
 
-## 🤝 Let's Connect
+Experience with academic documentation, software requirements, user story validation, content review, and communication across technical and non-technical teams.
 
-- **LinkedIn:** [linkedin.com/in/camilaevangelista01](https://www.linkedin.com/in/camilaevangelista01)
-- **Email:** camilaeva@gmail.com
+**Research & Data Analysis**
+
+Academic background combining information systems, geosciences, oceanography, and analytical research.
 
 ---
 
+## EDUCATION
+
+**B.Sc. in Information Systems**  
+Federal University of Pará (UFPA) — In progress
+
+**M.Sc. in Geology and Geochemistry**  
+Federal University of Pará (UFPA) — 2013
+
+**B.Sc. in Oceanography**  
+Federal University of Pará (UFPA) — 2006
+
+---
+
+## CURRENT LEARNING FOCUS
+
+- Software development and programming in C
+- Algorithms and data structures
+- Artificial Intelligence and LLM evaluation
+- Data analysis and computational problem-solving
+
+---
+
+## CONTACT
+
+**LinkedIn:** [linkedin.com/in/camilaevangelista01](https://www.linkedin.com/in/camilaevangelista01)
+
+**Email:** [camilaeva@gmail.com](mailto:camilaeva@gmail.com)
+
+---
+
+*Combining analytical thinking, interdisciplinary knowledge, and technology to build meaningful solutions.*
 *Always learning, building, researching, and exploring the possibilities of technology.*
