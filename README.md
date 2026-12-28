@@ -12,27 +12,40 @@ I bring together analytical thinking, technical communication, and an interdisci
 
 ## AREAS OF INTEREST
 
-| Artificial Intelligence | Software Development |
-|---|---|
-| LLM Evaluation | C Programming |
-| AI Training | Python |
-| Content Quality Assessment | Software Engineering |
+**Artificial Intelligence**
+- LLM Evaluation
+- AI Training
+- Content Quality Assessment
+- AI Ethics and Regulation
 
-| Data & Research | Technical Communication |
-|---|---|
-| Data Analysis | Technical Writing |
-| Academic Research | Requirements Engineering |
-| Data Science | Documentation |
+**Software Development**
+- C Programming
+- Python
+- JavaScript
+- Software Engineering
+- Algorithms and Data Structures
+
+**Data & Research**
+- Data Analysis
+- Data Science
+- Academic Research
+- Computational Problem-Solving
+
+**Technical Communication**
+- Technical Writing
+- Requirements Engineering
+- Documentation
+- Content Review
 
 ---
 
 ## TECHNOLOGIES & TOOLS
 
-**Programming:** C, Python, R, JavaScript
+**Programming Languages:** C, Python, R, JavaScript
 
-**Web:** HTML, CSS
+**Web Technologies:** HTML, CSS
 
-**Data & Analysis:** Jupyter Notebook, Data Analysis
+**Data Analysis:** Jupyter Notebook
 
 **Development Tools:** Git, GitHub, Make
 
@@ -59,7 +72,7 @@ The system recommends potential undergraduate thesis (TCC) advisors by comparing
 
 **AI Training & Content Evaluation**
 
-Interest in AI training projects involving language quality, response evaluation, factual consistency, and improvement of LLM outputs in Brazilian Portuguese.
+Focused on AI training and evaluation opportunities involving Brazilian Portuguese language quality, LLM response assessment, factual consistency, and guideline-based content review.
 
 **Technical Writing & Requirements Analysis**
 
@@ -101,5 +114,4 @@ Federal University of Pará (UFPA) — 2006
 
 ---
 
-*Combining analytical thinking, interdisciplinary knowledge, and technology to build meaningful solutions.*
-*Always learning, building, researching, and exploring the possibilities of technology.*
+*Combining interdisciplinary knowledge, analytical thinking, and technology to build meaningful solutions.*
